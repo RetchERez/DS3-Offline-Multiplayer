@@ -8,6 +8,13 @@ Computer-controlled phantoms take the place of other players and follow the game
 
 > **Never on the normal online game.** This mod changes game data files. Going online with modified files can get your account soft-banned. Play it offline, or with Seamless Co-op, and in no other way.
 
+## New in v2.5: a different crowd every time
+
+- **Fresh people in every other world**: the host's phantoms, the dark spirits, the mad phantom and the blue spirits are picked at random from the area's own people each time, nobody twice in one world
+- **Many hosts**: every area has 5 hosts you can invade and 6 who can summon you, each with a name, face and kit of their own
+- **Signs change places**: each time an area loads, the sign phantoms of each colour swap spots; who you can see still follows your level
+- **A ghost of its own**: the ghost of another player has a name and look of their own
+
 ## New in v2.0: you in other worlds
 
 - **White Sign Soapstone**: put your sign down, be summoned to a host on his way to the area's boss, follow him through the fog and beat the boss together

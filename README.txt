@@ -1,4 +1,4 @@
-DARK SOULS III OFFLINE MULTIPLAYER - v2.4
+DARK SOULS III OFFLINE MULTIPLAYER - v2.5
 
 Dark Souls III's multiplayer, played completely offline. Computer-controlled phantoms stand in for
 other players and follow the game's own multiplayer rules, through the whole game and both DLCs.
@@ -39,7 +39,22 @@ LANGUAGES
   text in that language, and the orange messages are built from the game's own phrases in that
   language. The names of the phantoms stay as they are, like the names of real players.
 
-UPDATING FROM v1.x
+NEW IN v2.5: A DIFFERENT CROWD EVERY TIME
+  - Other worlds are cast fresh every time one loads. The host's phantoms, the dark spirits,
+    the mad phantom and the blue spirits are picked at random from that area's own people,
+    nobody twice in one world, and rarely the same person in a role twice in a row
+  - The host changes too: every area has 5 hosts you can invade and 6 hosts who can summon
+    you, each with a name, face and kit of their own (144 new hosts in all). Before, each area
+    had one of each, dressed like one of the area's phantoms
+  - Summon signs change places: each time you load an area, the people of each sign colour
+    swap spots, so the bonfire sign is not always the same person. Who you can see still
+    follows your level, as before
+  - The ghost of another player has a name and look of their own
+  - Your own world's people stay at home while you are in another world, so nobody is in two
+    places at once
+  Small areas have fewer people to pick from, so some roles there change less often
+
+UPDATING FROM v1.x OR v2.x
   Delete the old folders from Mod Engine 2's "mod" folder first, then copy the six new ones.
   Your save carries over.
 
@@ -361,6 +376,12 @@ WHERE v2.0's OTHER WORLDS DIFFER FROM REAL ONLINE
   - No ratings on messages, no passwords, voice chat or trading: those need real players
 
 CHANGELOG
+  v2.5
+  - Other worlds are cast fresh every time one loads: the host's phantoms, the dark spirits, the mad phantom and the blue spirits are picked at random from the area's own people, nobody twice in one world and rarely the same person in a role twice in a row (reported: "High Wall has only same phantoms for coop and host")
+  - Every area has 5 hosts you can invade and 6 hosts who can summon you, each with a name, face and kit of their own; the old hosts got new kit too (at the High Wall the host you invaded wore the same kit as the invader at your side)
+  - Summon signs change places: each time an area loads, the people of each sign colour swap spots, so the bonfire sign is not always the same person; who you can see still follows your level
+  - The ghost of another player has a name and look of their own
+  - Your own world's people stay at home while you are in another world, so nobody is in two places at once
   v2.4
   - Dark spirits no longer drop the weapons and armour of the game's own invaders; you get only the mod's own rewards
   - While you are in another world, your own world's items, summon signs and bonfires are gone; they come back when you are home
