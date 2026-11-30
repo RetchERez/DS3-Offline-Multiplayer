@@ -8,6 +8,13 @@ Computer-controlled phantoms take the place of other players and follow the game
 
 > **Never on the normal online game.** This mod changes game data files. Going online with modified files can get your account soft-banned. Play it offline, or with Seamless Co-op, and in no other way.
 
+## New in v2.6: the Silent Soapstone, and whole worlds
+
+- **Silent Soapstone**: a new item you are given in every multiplayer area; use it to silence the messages, bloodstains and ghosts of other worlds, and again to bring them back
+- **Whole worlds**: the worlds you visit now hold everything your own world does, bosses, enemies and floors included
+- **Weapons of their area**: phantoms carry only weapons a player could have found by then, as with their armour
+- **More messages and bloodstains** in the Kiln and Filianore's Rest, and every one on floor you can reach
+
 ## New in v2.5: a different crowd every time
 
 - **Fresh people in every other world**: the host's phantoms, the dark spirits, the mad phantom and the blue spirits are picked at random from the area's own people each time, nobody twice in one world
@@ -27,7 +34,7 @@ Computer-controlled phantoms take the place of other players and follow the game
 - **Spears of the Church**: defend the church of the Ringed City, with the painting guardians at your side
 - **Undead Match** at the Firelink Shrine bonfire: six formats, four arenas
 - **Smarter phantoms**: dark spirits dodge, guard, parry, circle and punish in six fighting styles; summoned allies greet you, keep near you, buff at the boss's fog and heal
-- **Ghosts and bloodstains**: ghosts of other players, also seated at bonfires; bloodstains can be touched
+- **Ghosts and bloodstains**: ghosts of other players, also by bonfires; bloodstains can be touched
 
 ## In your own world (since v1.0)
 

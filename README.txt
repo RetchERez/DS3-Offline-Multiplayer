@@ -1,4 +1,4 @@
-DARK SOULS III OFFLINE MULTIPLAYER - v2.5
+DARK SOULS III OFFLINE MULTIPLAYER - v2.6
 
 Dark Souls III's multiplayer, played completely offline. Computer-controlled phantoms stand in for
 other players and follow the game's own multiplayer rules, through the whole game and both DLCs.
@@ -39,6 +39,18 @@ LANGUAGES
   text in that language, and the orange messages are built from the game's own phrases in that
   language. The names of the phantoms stay as they are, like the names of real players.
 
+NEW IN v2.6: THE SILENT SOAPSTONE, AND WHOLE WORLDS
+  - The Silent Soapstone: you are given one in any multiplayer area, as with the Offline
+    Separation Crystal. Use it to silence the messages, bloodstains and ghosts of other worlds;
+    use it again to bring them back. The setting stays until you change it
+  - Other worlds are whole: in 11 areas some of your own world's bosses, enemies, objects and even
+    floors were missing from the worlds you visit, among them the Nameless King, the Crystal Sage
+    and Pontiff Sulyvahn
+  - Phantoms carry only weapons a player could have found by their area, as their armour already
+    was. Twinks still turn up
+  - More messages and bloodstains in the Kiln of the First Flame and Filianore's Rest, and every
+    message and bloodstain now lies on floor a player can reach
+
 NEW IN v2.5: A DIFFERENT CROWD EVERY TIME
   - Other worlds are cast fresh every time one loads. The host's phantoms, the dark spirits,
     the mad phantom and the blue spirits are picked at random from that area's own people,
@@ -73,6 +85,10 @@ WITH SEAMLESS CO-OP
   and the Undead Match need the game started WITHOUT Seamless Co-op. Take off Blue Sentinels, Blade
   of the Darkmoon, Watchdogs of Farron, Aldrich Faithful and Spears of the Church while Seamless
   Co-op is loaded, or the mod keeps trying to send you to a world that never opens.
+  The Watchdog and Aldrich Faithful invaders still come to your own world in their zones, and
+  what they leave (Wolf's Blood Swordgrass, Human Dregs) is the game's own item: it stays on your
+  character after the mod is removed. Seamless Co-op keeps that character in its own save file,
+  not in your normal one.
   Keeping you off the game's official servers in this setup is Seamless Co-op's job, not this mod's.
 
 UNINSTALL
@@ -142,7 +158,8 @@ SMARTER PHANTOMS
 
 GHOSTS AND BLOODSTAINS
   - Now and then the white ghost of another player appears near you for a few seconds; near a
-    bonfire he sits by it
+    bonfire he stands by it
+  - The Silent Soapstone hides the messages, bloodstains and ghosts; use it again to bring them back
   - Standing on a bloodstain shows "Touch Bloodstain": a red ghost plays out its death. One replay,
     then rest at a bonfire for the next
 
@@ -257,7 +274,7 @@ THE RULES IT FOLLOWS (Dark Souls III's own)
   - The game's own NPC summons (Sirris, Anri, Sword Master...) count toward the two-ally limit
 
 MESSAGES ON THE GROUND
-  1,378 orange messages across the game, written the way players write them with the game's own
+  1,381 orange messages across the game, written the way players write them with the game's own
   phrases: by bonfires, before boss doors, and in odd places. Like online, some help and some lie.
   They are at the spots where the game puts enemies and invaders, and out on open ground where
   things walk. They come and go as online, more slowly than bloodstains: about six in ten are
@@ -273,7 +290,7 @@ MESSAGES ON THE GROUND
   They cannot be rated.
 
 BLOODSTAINS
-  1,190 bloodstain spots across the game, on open ground: where things walk, not where they stand.
+  1,196 bloodstain spots across the game, on open ground: where things walk, not where they stand.
   Most are where a level kills people: outside boss doors, beside the ambush where several come
   at once, beside the tough enemy, where invaders catch their host, beside drops. There are two or
   three in front of every mimic. About a quarter are just somewhere, the way people really die.
@@ -296,7 +313,7 @@ WHO YOU MEET
   fewer where the game keeps many characters of its own, and every sign you see can be answered.
   384 people (about one in twenty a troll with no armour, just a weapon, and about one in twenty with a joke name), each with their own name, face, armour, weapons and spells - no two carry the same kit
   They are meant to look and fight like players:
-  - Geared for where you meet them. Armour is only what a player could have found by that area
+  - Geared for where you meet them. Armour and weapons are only what a player could have found by that area
     (starting-class sets and Lothric Knight armour at the High Wall, Ringed Knight armour only in
     the Ringed City). The exception everybody has met, the twink with gear from anywhere, is about
     one in ten in the first three areas (where twinks really hunt) and one in twenty-five after
@@ -376,6 +393,13 @@ WHERE v2.0's OTHER WORLDS DIFFER FROM REAL ONLINE
   - No ratings on messages, no passwords, voice chat or trading: those need real players
 
 CHANGELOG
+  v2.6
+  - The Silent Soapstone: a new item you are given in every multiplayer area; use it to silence the messages, bloodstains and ghosts of other worlds, and again to bring them back (asked for in the comments)
+  - Other worlds are whole: in 11 areas some of your own world's bosses, enemies, objects and even floors were missing from the worlds you visit, among them the Nameless King, the Crystal Sage and Pontiff Sulyvahn
+  - Phantoms carry only weapons a player could have found by their area, as their armour already was; twinks still turn up
+  - More messages and bloodstains in the Kiln and Filianore's Rest; and none out of reach any more: one bloodstain each there lay out in the void, and a few messages lay on spots no player can reach
+  - The ghost of another player no longer looks like it keeps dying by a bonfire; it now just stands there (reported: "the ghosts are constantly dying")
+  - With Seamless Co-op: the read-me now says how covenant items won in your own world are kept
   v2.5
   - Other worlds are cast fresh every time one loads: the host's phantoms, the dark spirits, the mad phantom and the blue spirits are picked at random from the area's own people, nobody twice in one world and rarely the same person in a role twice in a row (reported: "High Wall has only same phantoms for coop and host")
   - Every area has 5 hosts you can invade and 6 hosts who can summon you, each with a name, face and kit of their own; the old hosts got new kit too (at the High Wall the host you invaded wore the same kit as the invader at your side)
@@ -435,8 +459,8 @@ CHANGELOG
   - The game's own named invaders (Heysel, Kirk, Creighton and the rest) restored offline
   - 384 phantoms with their own names, faces, gear, builds and ways of turning up
   - Dark Souls III's level ranges decide who you meet, and everyone is toned to the area's level
-  - 1,378 orange messages that come and go, some honest and some not
-  - 1,190 bloodstain spots that come and go while you play
+  - 1,381 orange messages that come and go, some honest and some not
+  - 1,196 bloodstain spots that come and go while you play
   - Bonfires lock and area exits fog over while phantoms are in your world
   - Boss rules as online: no invasions in a boss fight, allies cross the fog, bosses are tougher with allies
   - Ember, Dried Finger, Seed of a Giant Tree, Way of Blue and the Black Separation Crystal all do their job
