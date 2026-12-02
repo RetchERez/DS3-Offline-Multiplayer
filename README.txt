@@ -1,4 +1,4 @@
-DARK SOULS III OFFLINE MULTIPLAYER - v2.6
+DARK SOULS III OFFLINE MULTIPLAYER - v2.7
 
 Dark Souls III's multiplayer, played completely offline. Computer-controlled phantoms stand in for
 other players and follow the game's own multiplayer rules, through the whole game and both DLCs.
@@ -23,10 +23,14 @@ WHAT YOU NEED
 INSTALL
   1. Unpack Mod Engine 2 anywhere
   2. Copy the SIX folders inside this archive's "mod" folder (event, map, menu, msg, param, script)
-     into Mod Engine 2's "mod" folder. (v1.2 had five; "script" is new and is needed)
-  3. Optional: copy "config_darksouls3.toml" from this archive's "Mod Engine 2 settings" folder over
-     the one in the Mod Engine 2 folder. It is Mod Engine 2's own settings with nothing to edit
-  4. Make sure Steam is already running, then start the game with Mod Engine 2's
+     into Mod Engine 2's "mod" folder. (v1.2 had five; "script" is new and is needed.) If an older
+     version is in there, delete its folders first: old and new files mixed make a sign say
+     "phantom summoned" with nobody there
+  3. Copy "config_darksouls3.toml" from this archive's "Mod Engine 2 settings" folder over the one
+     in the Mod Engine 2 folder. It is the setup the mod is played and tested with; nothing to edit
+  4. Set the game to start offline: Settings > Network > Launch Setting > Start offline. Or put
+     Steam in Offline Mode
+  5. Make sure Steam is already running, then start the game with Mod Engine 2's
      "launchmod_darksouls3.bat". (If Steam is not running, Steam restarts the game WITHOUT the mod
      and you get the plain game: no signs, no messages)
   You have it right when summon signs and orange messages appear in the High Wall of Lothric
@@ -155,6 +159,8 @@ SMARTER PHANTOMS
   - Summoned allies greet you once, keep near you, drink Estus, cast their buffs at the boss's
     fog, heal you if they carry a healing miracle, and may thank you after a hard fight
   - Summoned allies in the first seven areas hit harder: about as hard as you, not harder
+  - Allies keep up: one left behind at a ladder or a drop the game will not let him take is brought
+    to your side
 
 GHOSTS AND BLOODSTAINS
   - Now and then the white ghost of another player appears near you for a few seconds; near a
@@ -393,6 +399,10 @@ WHERE v2.0's OTHER WORLDS DIFFER FROM REAL ONLINE
   - No ratings on messages, no passwords, voice chat or trading: those need real players
 
 CHANGELOG
+  v2.7
+  - Allies and the co-op host no longer stay stuck at a ladder or a drop the game will not let them take: one left more than 20 m behind for 10 seconds, outside a boss fight, is brought to you (reported: Elsbet would not climb down a ladder on the High Wall)
+  - The Mod Engine 2 settings file in the archive is now the one the mod is played and tested with, and copying it is an install step, not an option
+  - The read-me says what to check when a sign says "phantom summoned" and nobody comes, when a bloodstain shows nothing, when no second invader comes, and where Seamless Co-op keeps your character
   v2.6
   - The Silent Soapstone: a new item you are given in every multiplayer area; use it to silence the messages, bloodstains and ghosts of other worlds, and again to bring them back (asked for in the comments)
   - Other worlds are whole: in 11 areas some of your own world's bosses, enemies, objects and even floors were missing from the worlds you visit, among them the Nameless King, the Crystal Sage and Pontiff Sulyvahn
@@ -468,6 +478,18 @@ CHANGELOG
   - Chaos version: the same rules in a far busier world
 
 IF SOMETHING LOOKS WRONG
+  - "Phantom summoned" or "invaded" shows but nobody comes: check the game is offline (INSTALL
+    step 4), that the old folders were deleted before the new ones were copied, and that this
+    archive's settings file is in the Mod Engine 2 folder (step 3). Nothing else may be in Mod
+    Engine 2's "mod" folder. Then quit to the main menu and load your character again
+  - A bloodstain shows nothing the second time: each one replays once, then rest at a bonfire
+  - No second invasion: after an invasion the cooldown runs (15 minutes alone, 10 with one ally,
+    5 with two; half that in the Chaos version), and the next invader still takes a while to find
+    you. Once the area's boss is dead, nobody invades there any more
+  - Your Seamless Co-op character is missing: Seamless Co-op keeps it in its own save,
+    DS30000.co2, beside the normal DS30000.sl2 in %APPDATA%\DarkSoulsIII\<number>. Play it
+    with this mod as WITH SEAMLESS CO-OP says, or back up DS30000.sl2 and copy DS30000.co2 over
+    it, renamed DS30000.sl2
   - Nothing happens at all: you must be embered, and the area's boss must be alive. Invasions take
     minutes to start, as online; the Dried Finger brings them sooner
   - No white or gold signs: they need the Ember (use one, or beat a boss), the area's boss alive,

@@ -8,6 +8,12 @@ Computer-controlled phantoms take the place of other players and follow the game
 
 > **Never on the normal online game.** This mod changes game data files. Going online with modified files can get your account soft-banned. Play it offline, or with Seamless Co-op, and in no other way.
 
+## New in v2.7: allies keep up
+
+- **Allies keep up**: an ally left behind at a ladder or a drop the game will not let him take is brought to your side, and so is the host who summoned you
+- **Tested settings**: the Mod Engine 2 settings file in the archive is the one the mod is played and tested with, and copying it is now an install step
+- **Troubleshooting**: the read-me says what to check when a sign says "phantom summoned" and nobody comes, and where Seamless Co-op keeps your character
+
 ## New in v2.6: the Silent Soapstone, and whole worlds
 
 - **Silent Soapstone**: a new item you are given in every multiplayer area; use it to silence the messages, bloodstains and ghosts of other worlds, and again to bring them back
@@ -58,9 +64,9 @@ English, French, German, Italian, Spanish (Spain), Spanish (Latin America), Port
 ## Install
 
 1. Unpack Mod Engine 2 anywhere
-2. Copy the six folders inside the archive's `mod` folder (`event`, `map`, `menu`, `msg`, `param`, `script`) into Mod Engine 2's `mod` folder
-3. Optional: copy `config_darksouls3.toml` from the archive's `Mod Engine 2 settings` folder over the one in the Mod Engine 2 folder
-4. Set the game to start offline: Settings > Network > Launch Setting > Start offline
+2. Copy the six folders inside the archive's `mod` folder (`event`, `map`, `menu`, `msg`, `param`, `script`) into Mod Engine 2's `mod` folder; if an older version is in there, delete its folders first
+3. Copy `config_darksouls3.toml` from the archive's `Mod Engine 2 settings` folder over the one in the Mod Engine 2 folder
+4. Set the game to start offline: Settings > Network > Launch Setting > Start offline, or put Steam in Offline Mode
 5. With Steam already running, start the game with Mod Engine 2's `launchmod_darksouls3.bat`
 
 Install the normal archive **or** the Chaos archive, not both. The full read-me, with every rule and the changelog, is `README.txt` inside each archive and [here](README.txt).
