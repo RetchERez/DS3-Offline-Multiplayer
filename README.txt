@@ -402,6 +402,8 @@ CHANGELOG
   v2.8
   - A host you invade is always your enemy: in every world you invade you are kept on the game's own team for that invasion (Red Eye Orb, Mound-maker, Watchdog of Farron, Aldrich Faithful, Spear of the Church), so the host and his phantoms fight you; back in your own world you are on your own team again (reported: an invaded host who stood still)
   - No other world starts while you are at a bonfire: a Blue Sentinel called while you rest is summoned once you have walked a few steps away (reported: summoned while sitting at a bonfire and left hanging in the air)
+  - Hosts play their world: the host you invade walks on towards the next boss and fights what he sees on the way, you or the world's monsters, and he is a step harder than an invader, with two more Estus
+  - Monsters go for the host: while you are far from him the world's monsters attack the host you invade; up close he is the host you fight
   v2.7
   - Allies and the co-op host no longer stay stuck at a ladder or a drop the game will not let them take: one left more than 20 m behind for 10 seconds, outside a boss fight, is brought to you (reported: Elsbet would not climb down a ladder on the High Wall)
   - The Mod Engine 2 settings file in the archive is now the one the mod is played and tested with, and copying it is an install step, not an option

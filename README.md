@@ -12,6 +12,8 @@ Computer-controlled phantoms take the place of other players and follow the game
 
 - **Hosts who fight back**: in every world you invade you are kept on the game's own team for that invasion, so the host and his phantoms always fight you
 - **Not at a bonfire**: no other world starts while you rest at a bonfire; a Blue Sentinel called then is summoned once you walk away
+- **Hosts play their world**: the host you invade walks on towards the next boss and fights what he sees on the way, you or the monsters; he is a step harder than an invader, with two more Estus
+- **Monsters go for the host**: while you are far from him the world's monsters attack the host you invade; up close he is the host you fight
 
 ## New in v2.7: allies keep up
 
