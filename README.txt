@@ -1,4 +1,4 @@
-DARK SOULS III OFFLINE MULTIPLAYER - v2.7
+DARK SOULS III OFFLINE MULTIPLAYER - v2.8
 
 Dark Souls III's multiplayer, played completely offline. Computer-controlled phantoms stand in for
 other players and follow the game's own multiplayer rules, through the whole game and both DLCs.
@@ -399,6 +399,9 @@ WHERE v2.0's OTHER WORLDS DIFFER FROM REAL ONLINE
   - No ratings on messages, no passwords, voice chat or trading: those need real players
 
 CHANGELOG
+  v2.8
+  - A host you invade is always your enemy: in every world you invade you are kept on the game's own team for that invasion (Red Eye Orb, Mound-maker, Watchdog of Farron, Aldrich Faithful, Spear of the Church), so the host and his phantoms fight you; back in your own world you are on your own team again (reported: an invaded host who stood still)
+  - No other world starts while you are at a bonfire: a Blue Sentinel called while you rest is summoned once you have walked a few steps away (reported: summoned while sitting at a bonfire and left hanging in the air)
   v2.7
   - Allies and the co-op host no longer stay stuck at a ladder or a drop the game will not let them take: one left more than 20 m behind for 10 seconds, outside a boss fight, is brought to you (reported: Elsbet would not climb down a ladder on the High Wall)
   - The Mod Engine 2 settings file in the archive is now the one the mod is played and tested with, and copying it is an install step, not an option

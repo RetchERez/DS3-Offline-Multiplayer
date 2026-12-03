@@ -8,6 +8,11 @@ Computer-controlled phantoms take the place of other players and follow the game
 
 > **Never on the normal online game.** This mod changes game data files. Going online with modified files can get your account soft-banned. Play it offline, or with Seamless Co-op, and in no other way.
 
+## New in v2.8: hosts who fight back
+
+- **Hosts who fight back**: in every world you invade you are kept on the game's own team for that invasion, so the host and his phantoms always fight you
+- **Not at a bonfire**: no other world starts while you rest at a bonfire; a Blue Sentinel called then is summoned once you walk away
+
 ## New in v2.7: allies keep up
 
 - **Allies keep up**: an ally left behind at a ladder or a drop the game will not let him take is brought to your side, and so is the host who summoned you
