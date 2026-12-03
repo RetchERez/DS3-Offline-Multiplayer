@@ -1,4 +1,4 @@
-DARK SOULS III OFFLINE MULTIPLAYER - v2.8
+DARK SOULS III OFFLINE MULTIPLAYER - v2.9
 
 Dark Souls III's multiplayer, played completely offline. Computer-controlled phantoms stand in for
 other players and follow the game's own multiplayer rules, through the whole game and both DLCs.
@@ -399,6 +399,8 @@ WHERE v2.0's OTHER WORLDS DIFFER FROM REAL ONLINE
   - No ratings on messages, no passwords, voice chat or trading: those need real players
 
 CHANGELOG
+  v2.9
+  - Home after every win: killing the host as a Mound-maker no longer leaves you invisible in his world, and if the way home ever stalls after a win you are sent home as the Black Separation Crystal does (reported: invisible after killing the host, not sent home even by dying)
   v2.8
   - A host you invade is always your enemy: in every world you invade you are kept on the game's own team for that invasion (Red Eye Orb, Mound-maker, Watchdog of Farron, Aldrich Faithful, Spear of the Church), so the host and his phantoms fight you; back in your own world you are on your own team again (reported: an invaded host who stood still)
   - No other world starts while you are at a bonfire: a Blue Sentinel called while you rest is summoned once you have walked a few steps away (reported: summoned while sitting at a bonfire and left hanging in the air)

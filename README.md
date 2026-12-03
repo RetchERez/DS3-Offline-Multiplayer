@@ -8,7 +8,11 @@ Computer-controlled phantoms take the place of other players and follow the game
 
 > **Never on the normal online game.** This mod changes game data files. Going online with modified files can get your account soft-banned. Play it offline, or with Seamless Co-op, and in no other way.
 
-## New in v2.8: hosts who fight back
+## New in v2.9: home after every win
+
+- **Home after every win**: killing the host as a Mound-maker no longer leaves you invisible in his world, and if the way home ever stalls after a win you are sent home as the Black Separation Crystal does
+
+## From v2.8: hosts who fight back
 
 - **Hosts who fight back**: in every world you invade you are kept on the game's own team for that invasion, so the host and his phantoms always fight you
 - **Not at a bonfire**: no other world starts while you rest at a bonfire; a Blue Sentinel called then is summoned once you walk away
