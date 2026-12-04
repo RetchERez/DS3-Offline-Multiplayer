@@ -8,7 +8,18 @@ Computer-controlled phantoms take the place of other players and follow the game
 
 > **Never on the normal online game.** This mod changes game data files. Going online with modified files can get your account soft-banned. Play it offline, or with Seamless Co-op, and in no other way.
 
-## New in v3.0: home after every win
+## New in v3.1: every reported session fixed
+
+- **Seen as the game shows you**: every summons and invasion puts on the game's own phantom look; blue for a Blue Sentinel, the Darkmoon look for a Blade of the Darkmoon, red for a Watchdog of Farron or an Aldrich Faithful, purple for a Mound-maker
+- **Your sign in the game's colours**: gold with the Warriors of Sunlight, purple with the Mound-makers, as on the normal online game
+- **Invasions that start apart**: you arrive on the host's way, where he came from or where the enemies he killed lie, up to 45 m off; beside him only about one time in twenty where the level leaves room
+- **No falls from the sky**: a session that cannot start takes you to your bonfire with the game's own warp (reported: fell from the sky and died)
+- **Blue Sentinels**: the summons starts properly (reported: "Unable to be summoned", left floating)
+- **Watchdogs of Farron and Aldrich Faithful**: you are on the invaders' side, so the host and his monsters can be hit (reported: host standing still, could not be hit)
+- **Home after every win, seen in play**: a Mound-maker who kills the host by the Red Sign Soapstone is sent home (reported: invisible, not sent home)
+- **White Sign Soapstone in the Undead Settlement, seen in play**: you are summoned into the host's world (reported: an empty world)
+
+## From v3.0: home after every win
 
 - **Home after every win**: killing the host as a Mound-maker no longer leaves you invisible in his world, and if the way home ever stalls after a win you are sent home as the Black Separation Crystal does
 
