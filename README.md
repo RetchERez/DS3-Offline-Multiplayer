@@ -11,9 +11,9 @@ Computer-controlled phantoms take the place of other players and follow the game
 ## New in v3.2: every world you visit plays its part
 
 - **Every session plays its world**: the scripts of the worlds you visit now run there; before, the game skipped them, so hosts stood still, could not be hurt and some summons failed (reported)
-- **Invaded hosts fight**: the host you invade walks his world, fights the monsters he meets and comes for you from up to 100 m away (reported: hosts who stand still and cannot be hurt)
-- **Monsters fight the host**: while you are over 100 m from him, the world's monsters attack the host you invade, as they would a real host
-- **Mound-makers by the White Sign Soapstone**: purple, and the host's enemy, so he fights you and you can hurt him (reported)
+- **Invaded hosts fight**: the host you invade walks his world, fights the monsters he meets and comes for you (reported: hosts who stand still and cannot be hurt)
+- **Monsters fight the host**: the world's monsters attack the host you invade, as they would a real host
+- **Mound-makers by the White Sign Soapstone**: purple, on the game's own team for them: the host, his phantoms and the monsters are all your enemies (reported: the monsters could not be hit)
 - **Blue Sentinels, seen in play**: you arrive on the ground in the host's world with the blue look (reported: sent into the sky, "Unable to be summoned")
 - **Items in other worlds**: your own world's items are gone from the worlds you visit; the bodies they lie on stay where they are
 
