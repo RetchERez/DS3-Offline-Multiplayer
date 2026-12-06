@@ -8,7 +8,16 @@ Computer-controlled phantoms take the place of other players and follow the game
 
 > **Never on the normal online game.** This mod changes game data files. Going online with modified files can get your account soft-banned. Play it offline, or with Seamless Co-op, and in no other way.
 
-## New in v3.1: every reported session fixed
+## New in v3.2: every world you visit plays its part
+
+- **Every session plays its world**: the scripts of the worlds you visit now run there; before, the game skipped them, so hosts stood still, could not be hurt and some summons failed (reported)
+- **Invaded hosts fight**: the host you invade walks his world, fights the monsters he meets and comes for you from up to 100 m away (reported: hosts who stand still and cannot be hurt)
+- **Monsters fight the host**: while you are over 100 m from him, the world's monsters attack the host you invade, as they would a real host
+- **Mound-makers by the White Sign Soapstone**: purple, and the host's enemy, so he fights you and you can hurt him (reported)
+- **Blue Sentinels, seen in play**: you arrive on the ground in the host's world with the blue look (reported: sent into the sky, "Unable to be summoned")
+- **Items in other worlds**: your own world's items are gone from the worlds you visit; the bodies they lie on stay where they are
+
+## From v3.1: every reported session fixed
 
 - **Seen as the game shows you**: every summons and invasion puts on the game's own phantom look; blue for a Blue Sentinel, the Darkmoon look for a Blade of the Darkmoon, red for a Watchdog of Farron or an Aldrich Faithful, purple for a Mound-maker
 - **Your sign in the game's colours**: gold with the Warriors of Sunlight, purple with the Mound-makers, as on the normal online game
