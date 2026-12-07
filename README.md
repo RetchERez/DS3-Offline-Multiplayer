@@ -8,7 +8,14 @@ Computer-controlled phantoms take the place of other players and follow the game
 
 > **Never on the normal online game.** This mod changes game data files. Going online with modified files can get your account soft-banned. Play it offline, or with Seamless Co-op, and in no other way.
 
-## New in v3.3: every summons finds its host; bonfires free again
+## New in v3.4: a way home from every world
+
+- **Home from another world**: the Homeward Bone, the Coiled Sword Fragment, the Homeward miracle and the Darksign take you home while you are in another world, as the Black Separation Crystal does; at home they work as before (reported: stuck on a loading screen after the Coiled Sword Fragment in the Cathedral of the Deep)
+- **Doors in the worlds you visit**: the game's doors already stand open in another world, as the host would have opened them on his way, and any other door there opens for you (reported: Undead Settlement, every door closed by Cliff Underside)
+- **Dark spirits that fight**: when you are summoned, as a Blue Sentinel or a Blade of the Darkmoon too, the dark spirit now comes to the host as his enemy; before, he stayed far off on the host's side and the visit had nobody to fight
+- **Better places to arrive**: no host waits and no visit begins beside a door that needs a key, so you never land on its far side; one host place in Irithyll of the Boreal Valley moved
+
+## From v3.3: every summons finds its host; bonfires free again
 
 - **Summons that find their host**: the game only creates the first 40 people of an area, and the hosts, phantoms and invaders of the worlds you visit came after them, so they never existed: "Unable to be summoned" in the Road of Sacrifices, Firelink Shrine and Irithyll, and no invader or host in the other areas (reported); every area now stays inside the game's limit, so the Road of Sacrifices and Irithyll have fewer signs and invaders of their own
 - **No visits from Firelink Shrine**: as in the game, Firelink Shrine takes no part in multiplayer: its own people fill the game's limit there; the Untended Graves keep their signs and invaders
