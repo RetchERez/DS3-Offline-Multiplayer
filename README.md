@@ -8,8 +8,12 @@ Computer-controlled phantoms take the place of other players and follow the game
 
 > **Never on the normal online game.** This mod changes game data files. Going online with modified files can get your account soft-banned. Play it offline, or with Seamless Co-op, and in no other way.
 
-## New in v3.3: bonfires free again
+## New in v3.3: every summons finds its host; bonfires free again
 
+- **Summons that find their host**: the game only creates the first 40 people of an area, and the hosts, phantoms and invaders of the worlds you visit came after them, so they never existed: "Unable to be summoned" in the Road of Sacrifices, Firelink Shrine and Irithyll, and no invader or host in the other areas (reported); every area now stays inside the game's limit, so the Road of Sacrifices and Irithyll have fewer signs and invaders of their own
+- **No visits from Firelink Shrine**: as in the game, Firelink Shrine takes no part in multiplayer: its own people fill the game's limit there; the Untended Graves keep their signs and invaders
+- **No pull from the next area**: an area loaded beside yours no longer sends you into its world while you rest at a bonfire (reported: sent into the sky in the Catacombs, then to the Irithyll Valley bonfire)
+- **Hosts you defend keep up**: as a Blue Sentinel or a Blade of the Darkmoon, a host left behind on a ladder or a drop is brought to you (reported: stuck on the High Wall ladder)
 - **Bonfires free again after an invasion**: an invader who stays more than 50 m from you for a minute goes home, so you can rest again (reported: could not rest at a bonfire until a reload)
 
 ## From v3.2: every world you visit plays its part
@@ -79,7 +83,7 @@ Computer-controlled phantoms take the place of other players and follow the game
 
 ## In your own world (since v1.0)
 
-- White, gold, red and purple summon signs, with 384 named phantoms behind them
+- White, gold, red and purple summon signs, with 244 named phantoms behind them
 - Dark spirits, Watchdogs of Farron and Aldrich Faithful who invade you; Blue Sentinels who answer Way of Blue
 - The game's named invaders restored
 - 1,378 orange messages and 1,190 bloodstains
