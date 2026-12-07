@@ -8,7 +8,12 @@ Computer-controlled phantoms take the place of other players and follow the game
 
 > **Never on the normal online game.** This mod changes game data files. Going online with modified files can get your account soft-banned. Play it offline, or with Seamless Co-op, and in no other way.
 
-## New in v3.4: a way home from every world
+## New in v3.5: every dark spirit an enemy, no phantom through the floor
+
+- **Later dark spirits**: the second dark spirit who comes after the first, the mad dark spirit and a fellow dark spirit now arrive on the invader team and come for the host, as the first one does since v3.4; before, they kept the host's side
+- **No phantom through the floor**: the host's second phantom and an answering blue spirit no longer drop through the ground as a summoned world loads (seen three times in the Road of Sacrifices and Irithyll of the Boreal Valley); they now go straight to the host's place, where before the second phantom stayed at the world's start
+
+## From v3.4: a way home from every world
 
 - **Home from another world**: the Homeward Bone, the Coiled Sword Fragment, the Homeward miracle and the Darksign take you home while you are in another world, as the Black Separation Crystal does; at home they work as before (reported: stuck on a loading screen after the Coiled Sword Fragment in the Cathedral of the Deep)
 - **Doors in the worlds you visit**: the game's doors already stand open in another world, as the host would have opened them on his way, and any other door there opens for you (reported: Undead Settlement, every door closed by Cliff Underside)
