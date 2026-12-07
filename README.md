@@ -8,7 +8,11 @@ Computer-controlled phantoms take the place of other players and follow the game
 
 > **Never on the normal online game.** This mod changes game data files. Going online with modified files can get your account soft-banned. Play it offline, or with Seamless Co-op, and in no other way.
 
-## New in v3.2: every world you visit plays its part
+## New in v3.3: bonfires free again
+
+- **Bonfires free again after an invasion**: an invader who stays more than 50 m from you for a minute goes home, so you can rest again (reported: could not rest at a bonfire until a reload)
+
+## From v3.2: every world you visit plays its part
 
 - **Every session plays its world**: the scripts of the worlds you visit now run there; before, the game skipped them, so hosts stood still, could not be hurt and some summons failed (reported)
 - **Invaded hosts fight**: the host you invade walks his world, fights the monsters he meets and comes for you (reported: hosts who stand still and cannot be hurt)
