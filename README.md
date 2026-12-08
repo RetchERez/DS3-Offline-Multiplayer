@@ -8,7 +8,13 @@ Computer-controlled phantoms take the place of other players and follow the game
 
 > **Never on the normal online game.** This mod changes game data files. Going online with modified files can get your account soft-banned. Play it offline, or with Seamless Co-op, and in no other way.
 
-## New in v3.5: every dark spirit an enemy, no phantom through the floor
+## New in v3.6: home items and bonfires for every character
+
+- **Home items at home**: the Homeward Bone, the Darksign and the Coiled Sword Fragment take you to your bonfire again for every character; since v3.4 a hollowed character got "There is no phantom to send home." and was not moved
+- **Bonfires at home**: a hollowed character's bonfires are no longer locked as if visiting another world; the mod now asks the game itself whether you are in your own world, as the game's own scripts do
+- **Named invaders**: a named invader still alive when you left an area is followed again when you come back, so its bonfire lock ends when it dies; before, the bonfires there stayed locked until you quit and reloaded
+
+## From v3.5: every dark spirit an enemy, no phantom through the floor
 
 - **Later dark spirits**: the second dark spirit who comes after the first, the mad dark spirit and a fellow dark spirit now arrive on the invader team and come for the host, as the first one does since v3.4; before, they kept the host's side
 - **No phantom through the floor**: the host's second phantom and an answering blue spirit no longer drop through the ground as a summoned world loads (seen three times in the Road of Sacrifices and Irithyll of the Boreal Valley); they now go straight to the host's place, where before the second phantom stayed at the world's start
