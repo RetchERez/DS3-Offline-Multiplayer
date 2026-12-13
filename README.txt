@@ -1,4 +1,4 @@
-DARK SOULS III OFFLINE MULTIPLAYER - v3.0
+DARK SOULS III OFFLINE MULTIPLAYER - v3.7
 
 Dark Souls III's multiplayer, played completely offline. Computer-controlled phantoms stand in for
 other players and follow the game's own multiplayer rules, through the whole game and both DLCs.
@@ -114,10 +114,11 @@ NEW IN v2.0: YOU IN OTHER WORLDS
   Every line on screen is the game's own. A session's world is the same area as its host has it:
   the enemies behind him are already dead, the ones ahead are alive.
   - White Sign Soapstone: your sign lies where you stood (other summon signs go while it is down);
-    20 to 50 seconds later you are summoned as a white phantom to a host on his way to the area's
-    boss. He may have a second phantom; a dark spirit invades him; a blue spirit may answer. Go
-    through the boss's fog after the host and beat the boss with him. Reward: an Ember (a Sunlight
-    Medal for a Warrior of Sunlight), and your Ember is restored
+    20 to 50 seconds later you are summoned as a white phantom (gold for a Warrior of Sunlight) to
+    a host on his way to the area's boss. He may have a second phantom; a dark spirit invades him;
+    a blue spirit may answer. The host follows you: lead him to the boss's fog; he goes in first
+    and you follow, then beat the boss with him. Reward: an Ember (a Sunlight Medal for a Warrior
+    of Sunlight), and your Ember is restored
   - Using the same soapstone again takes your sign back. One sign at a time. An invasion of your
     own world removes it ("Your summon sign disappeared")
   - Co-op bosses: Vordt, Curse-rotted Greatwood, Crystal Sage, Abyss Watchers, Deacons of the Deep,
@@ -317,7 +318,7 @@ WHO YOU MEET
   The game itself only creates a few dozen of these people in one area, and any more than that
   simply do not exist: their signs would summon nobody. So each area holds at most 32,
   fewer where the game keeps many characters of its own, and every sign you see can be answered.
-  384 people (about one in twenty a troll with no armour, just a weapon, and about one in twenty with a joke name), each with their own name, face, armour, weapons and spells - no two carry the same kit
+  244 people (about one in twenty a troll with no armour, just a weapon, and about one in twenty with a joke name), each with their own name, face, armour, weapons and spells - no two carry the same kit
   They are meant to look and fight like players:
   - Geared for where you meet them. Armour and weapons are only what a player could have found by that area
     (starting-class sets and Lothric Knight armour at the High Wall, Ringed Knight armour only in
@@ -399,6 +400,49 @@ WHERE v2.0's OTHER WORLDS DIFFER FROM REAL ONLINE
   - No ratings on messages, no passwords, voice chat or trading: those need real players
 
 CHANGELOG
+  v3.7
+  - Home after a win: after you kill the host, or win any other session, you are sent home again; since v3.6 you could be left invisible in his world, without your items, until you quit the game
+  - Warrior of Sunlight: summoned by the White Sign Soapstone, a Warrior of Sunlight is a gold phantom, as the game's own gold sign phantoms are; before, white
+  - Bosses you can reach: in an area with two bosses, the host heads for one whose way is open in your world: the Abyss Watchers only after the wolf's blood door opens, Aldrich only after Pontiff Sulyvahn, Sister Friede only after the chapel's rope is pulled, until then the Champion's Gravetender, below the rope bridge you can cut down; Darkeater Midir only after he is driven off the bridge; the door you opened is open in his world too, and he goes to the boss that was chosen; before, he always headed for the same one, or stood at a shut door
+  - Phantom names: white and gold signs are now the game's own, so a phantom you summon shows name and health bar over the head, and you see the portrait and the game's own question before you summon; every host you are summoned by shows name and health bar too, before only some did; dark spirits and other enemies show theirs when hit; blue spirits, purple phantoms and the other phantoms in a host's world still have none
+  - Hosts that move: the host, his phantoms and the dark spirits in a world you visit now walk, fight and can be hit wherever you meet them; before, a host more than about 25 m away stood still until you came close, and in some places you walked straight through him; one host in six was set up as the dark spirit by mistake, and Trude, Mab, Tibalt and Leoric stood on the wrong side in another world; a dark spirit who cannot reach the host is brought to him after a short while, the phantoms of a host you invade are at his side, and a sign you put down right after coming home is answered again
+  - Signs come back: a phantom who goes home alive can be summoned again after a minute or two, and while a fallen one waits for your next rest, another sign takes that place; before, every used sign was gone until the area loaded again, and the signs ran out
+  - Ghosts at the bonfires: the ghost of another player now appears by the bonfire where you are; before, the game never moved it there
+  - Read me: the White Sign Soapstone text now says how it works: the host follows you, so you lead him to the boss's fog; he goes in first and you follow
+  v3.6
+  - Home items at home: the Homeward Bone, the Darksign and the Coiled Sword Fragment take you to your bonfire again for every character; since v3.4 a hollowed character got "There is no phantom to send home." and was not moved
+  - Bonfires at home: a hollowed character's bonfires are no longer locked as if visiting another world; the mod now asks the game itself whether you are in your own world, as the game's own scripts do
+  - Named invaders: a named invader still alive when you left an area is followed again when you come back, so its bonfire lock ends when it dies; before, the bonfires there stayed locked until you quit and reloaded
+  v3.5
+  - Later dark spirits: the second dark spirit who comes after the first, the mad dark spirit and a fellow dark spirit now arrive on the invader team and come for the host, as the first one does since v3.4; before, they kept the host's side
+  - No phantom through the floor: the host's second phantom and an answering blue spirit no longer drop through the ground as a summoned world loads (seen three times in the Road of Sacrifices and Irithyll of the Boreal Valley); they now go straight to the host's place, where before the second phantom stayed at the world's start
+  v3.4
+  - Home from another world: the Homeward Bone, the Coiled Sword Fragment, the Homeward miracle and the Darksign take you home while you are in another world, as the Black Separation Crystal does; at home they work as before (reported: stuck on a loading screen after the Coiled Sword Fragment in the Cathedral of the Deep)
+  - Doors in the worlds you visit: the game's doors already stand open in another world, as the host would have opened them on his way, and any other door there opens for you (reported: Undead Settlement, every door closed by Cliff Underside)
+  - Dark spirits that fight: when you are summoned, as a Blue Sentinel or a Blade of the Darkmoon too, the dark spirit now comes to the host as his enemy; before, he stayed far off on the host's side and the visit had nobody to fight
+  - Better places to arrive: no host waits and no visit begins beside a door that needs a key, so you never land on its far side; one host place in Irithyll of the Boreal Valley moved
+  v3.3
+  - Summons that find their host: the game only creates the first 40 people of an area, and the hosts, phantoms and invaders of the worlds you visit came after them, so they never existed: "Unable to be summoned" in the Road of Sacrifices, Firelink Shrine and Irithyll, and no invader or host in the other areas (reported); every area now stays inside the game's limit, so the Road of Sacrifices and Irithyll have fewer signs and invaders of their own
+  - No visits from Firelink Shrine: as in the game, Firelink Shrine takes no part in multiplayer: its own people fill the game's limit there; the Untended Graves keep their signs and invaders
+  - No pull from the next area: an area loaded beside yours no longer sends you into its world while you rest at a bonfire (reported: sent into the sky in the Catacombs, then to the Irithyll Valley bonfire)
+  - Hosts you defend keep up: as a Blue Sentinel or a Blade of the Darkmoon, a host left behind on a ladder or a drop is brought to you (reported: stuck on the High Wall ladder)
+  - Bonfires free again after an invasion: an invader who stays more than 50 m from you for a minute goes home, so you can rest again (reported: could not rest at a bonfire until a reload)
+  v3.2
+  - Every session plays its world: the scripts of the worlds you visit now run there; before, the game skipped them, so hosts stood still, could not be hurt and some summons failed (reported)
+  - Invaded hosts fight: the host you invade walks his world, fights the monsters he meets and comes for you (reported: hosts who stand still and cannot be hurt)
+  - Monsters fight the host: the world's monsters attack the host you invade, as they would a real host
+  - Mound-makers by the White Sign Soapstone: purple, on the game's own team for them: the host, his phantoms and the monsters are all your enemies (reported: the monsters could not be hit)
+  - Blue Sentinels, seen in play: you arrive on the ground in the host's world with the blue look (reported: sent into the sky, "Unable to be summoned")
+  - Items in other worlds: your own world's items are gone from the worlds you visit; the bodies they lie on stay where they are
+  v3.1
+  - Seen as the game shows you: every summons and invasion puts on the game's own phantom look; blue for a Blue Sentinel, the Darkmoon look for a Blade of the Darkmoon, red for a Watchdog of Farron or an Aldrich Faithful, purple for a Mound-maker
+  - Your sign in the game's colours: gold with the Warriors of Sunlight, purple with the Mound-makers, as on the normal online game
+  - Invasions that start apart: you arrive on the host's way, where he came from or where the enemies he killed lie, up to 45 m off; beside him only about one time in twenty where the level leaves room
+  - No falls from the sky: a session that cannot start takes you to your bonfire with the game's own warp (reported: fell from the sky and died)
+  - Blue Sentinels: the summons starts properly (reported: "Unable to be summoned", left floating)
+  - Watchdogs of Farron and Aldrich Faithful: you are on the invaders' side, so the host and his monsters can be hit (reported: host standing still, could not be hit)
+  - Home after every win, seen in play: a Mound-maker who kills the host by the Red Sign Soapstone is sent home (reported: invisible, not sent home)
+  - White Sign Soapstone in the Undead Settlement, seen in play: you are summoned into the host's world (reported: an empty world)
   v3.0
   - Home after every win: killing the host as a Mound-maker no longer leaves you invisible in his world, and if the way home ever stalls after a win you are sent home as the Black Separation Crystal does (reported: invisible after killing the host, not sent home even by dying)
   v2.8

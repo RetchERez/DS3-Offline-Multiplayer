@@ -8,7 +8,18 @@ Computer-controlled phantoms take the place of other players and follow the game
 
 > **Never on the normal online game.** This mod changes game data files. Going online with modified files can get your account soft-banned. Play it offline, or with Seamless Co-op, and in no other way.
 
-## New in v3.6: home items and bonfires for every character
+## New in v3.7: home after a win, gold for Sunlight, bosses you can reach
+
+- **Home after a win**: after you kill the host, or win any other session, you are sent home again; since v3.6 you could be left invisible in his world, without your items, until you quit the game
+- **Warrior of Sunlight**: summoned by the White Sign Soapstone, a Warrior of Sunlight is a gold phantom, as the game's own gold sign phantoms are; before, white
+- **Bosses you can reach**: in an area with two bosses, the host heads for one whose way is open in your world: the Abyss Watchers only after the wolf's blood door opens, Aldrich only after Pontiff Sulyvahn, Sister Friede only after the chapel's rope is pulled, until then the Champion's Gravetender, below the rope bridge you can cut down; Darkeater Midir only after he is driven off the bridge; the door you opened is open in his world too, and he goes to the boss that was chosen; before, he always headed for the same one, or stood at a shut door
+- **Phantom names**: white and gold signs are now the game's own, so a phantom you summon shows name and health bar over the head, and you see the portrait and the game's own question before you summon; every host you are summoned by shows name and health bar too, before only some did; dark spirits and other enemies show theirs when hit; blue spirits, purple phantoms and the other phantoms in a host's world still have none
+- **Hosts that move**: the host, his phantoms and the dark spirits in a world you visit now walk, fight and can be hit wherever you meet them; before, a host more than about 25 m away stood still until you came close, and in some places you walked straight through him; one host in six was set up as the dark spirit by mistake, and Trude, Mab, Tibalt and Leoric stood on the wrong side in another world; a dark spirit who cannot reach the host is brought to him after a short while, the phantoms of a host you invade are at his side, and a sign you put down right after coming home is answered again
+- **Signs come back**: a phantom who goes home alive can be summoned again after a minute or two, and while a fallen one waits for your next rest, another sign takes that place; before, every used sign was gone until the area loaded again, and the signs ran out
+- **Ghosts at the bonfires**: the ghost of another player now appears by the bonfire where you are; before, the game never moved it there
+- **Read me**: the White Sign Soapstone text now says how it works: the host follows you, so you lead him to the boss's fog; he goes in first and you follow
+
+## From v3.6: home items and bonfires for every character
 
 - **Home items at home**: the Homeward Bone, the Darksign and the Coiled Sword Fragment take you to your bonfire again for every character; since v3.4 a hollowed character got "There is no phantom to send home." and was not moved
 - **Bonfires at home**: a hollowed character's bonfires are no longer locked as if visiting another world; the mod now asks the game itself whether you are in your own world, as the game's own scripts do
@@ -87,7 +98,7 @@ Computer-controlled phantoms take the place of other players and follow the game
 
 ## New in v2.0: you in other worlds
 
-- **White Sign Soapstone**: put your sign down, be summoned to a host on his way to the area's boss, follow him through the fog and beat the boss together
+- **White Sign Soapstone**: put your sign down, be summoned to a host on his way to the area's boss; he follows you, so lead him to the boss's fog, he goes in first and you follow, and beat the boss together
 - **Co-op to 19 bosses**, from Vordt to Slave Knight Gael; your own world's boss is left exactly as he was
 - **Red Sign Soapstone**: be summoned to a host's side for a duel
 - **Red Eye Orb and Cracked Red Eye Orb**: invade and hunt the host down
