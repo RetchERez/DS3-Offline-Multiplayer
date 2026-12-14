@@ -8,7 +8,15 @@ Computer-controlled phantoms take the place of other players and follow the game
 
 > **Never on the normal online game.** This mod changes game data files. Going online with modified files can get your account soft-banned. Play it offline, or with Seamless Co-op, and in no other way.
 
-## New in v3.7: home after a win, gold for Sunlight, bosses you can reach
+## New in v3.8: whole boss fights as a phantom, home after killing a phantom
+
+- **Mound-makers**: as a mad phantom you win by killing one of the host's phantoms: DUTY FULFILLED shows and you are sent home with your Vertebra Shackle; before, after an invasion your controls locked, you faded out and stayed in his world, and summoned by the White Sign Soapstone that kill could go uncounted
+- **Boss fights as a phantom**: summoned by the White Sign Soapstone you now get the whole fight: the Abyss Watchers' second phase, Sister Friede's second and third, the Nameless King after the King of the Storm, the copies of the Crystal Sage and of Pontiff Sulyvahn, the Old Demon King, the Demon Prince, Halflight and Slave Knight Gael; before, the parts that only a host's game starts never came, and the Abyss Watchers stopped after their first phase
+- **Archdragon Peak**: the King of the Storm is behind the fog in a host's world; before, no boss came there and the session could not be won
+- **Darkeater Midir**: the host goes in to the floor of Midir's pit; before, he walked off the ledge at the fog, died of the fall and the session ended
+- **Farron Keep**: the host heads for the Abyss Watchers only after the wolf's blood door is open in your world, as v3.7 meant; v3.7 tied the door to the Crystal Sage by mistake, so he could still stand at the shut door
+
+## From v3.7: home after a win, gold for Sunlight, bosses you can reach
 
 - **Home after a win**: after you kill the host, or win any other session, you are sent home again; since v3.6 you could be left invisible in his world, without your items, until you quit the game
 - **Warrior of Sunlight**: summoned by the White Sign Soapstone, a Warrior of Sunlight is a gold phantom, as the game's own gold sign phantoms are; before, white
