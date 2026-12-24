@@ -1,4 +1,4 @@
-DARK SOULS III OFFLINE MULTIPLAYER - v3.9
+DARK SOULS III OFFLINE MULTIPLAYER - v4.0
 
 Dark Souls III's multiplayer, played completely offline. Computer-controlled phantoms stand in for
 other players and follow the game's own multiplayer rules, through the whole game and both DLCs.
@@ -400,6 +400,14 @@ WHERE v2.0's OTHER WORLDS DIFFER FROM REAL ONLINE
   - No ratings on messages, no passwords, voice chat or trading: those need real players
 
 CHANGELOG
+  v4.0
+  - Sky fall fixed: using a summon sign beside a bonfire while the Red Eye Orb was searching could send you into the sky, falling with no way out, or restart the area; a search now never begins while a phantom of yours is with you
+  - Phantoms keep up: a phantom who falls behind or gets stuck is brought to you after a few seconds, unless he is fighting close by
+  - Phantoms and heights: a phantom waits instead of jumping after you from a high place, and takes no fall damage; neither does the host you are summoned by or invade; a fall from a deadly height still kills them, as it kills you
+  - Phantoms give way: a phantom standing on top of you steps back, so he no longer blocks a doorway
+  - Phantoms start sooner: after you summon him a phantom follows once you are 4 m away, or after 8 seconds; before it was 7 m or 40 seconds
+  - Bloodstains: Touch Bloodstain now shows every time you stand on a bloodstain, and again when you come back to it
+  - Summon signs: signs lie on the ground; some hung in the air or sat too low on uneven ground
   v3.9
   - Mound-makers: as a mad phantom your visit now lasts until the host is dead: kill his phantoms first if you like, the Vertebra Shackle comes with the host's death; before, killing his white phantoms ended the visit and sent you home
   - Sleeping bosses: summoned by the White Sign Soapstone, the Curse-rotted Greatwood, Darkeater Midir, the Twin Princes and the Soul of Cinder now start their fight when the host walks in; before, they waited until you walked up to them yourself
@@ -565,8 +573,8 @@ IF SOMETHING LOOKS WRONG
     bonfire first
   - Phantoms stand still and never fight: the "script" folder is missing from Mod Engine 2's "mod"
     folder
-  - An ally arrives and just stands there: about one in five waits for you to lead. Walk 7 m away
-    and he follows; he also starts if he is hit, or after 40 seconds
+  - An ally arrives and just stands there: about one in five waits for you to lead. Walk 4 m away
+    and he follows; he also starts if he is hit, or after 8 seconds
   - Your allies will not leave: use the Offline Separation Crystal (you are given one in any
     multiplayer area). The Black Separation Crystal sends YOU home from another world
   - With the Chaos version an invader comes within seconds of your embering, so bonfires are locked

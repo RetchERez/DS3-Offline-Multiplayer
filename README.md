@@ -8,7 +8,17 @@ Computer-controlled phantoms take the place of other players and follow the game
 
 > **Never on the normal online game.** This mod changes game data files. Going online with modified files can get your account soft-banned. Play it offline, or with Seamless Co-op, and in no other way.
 
-## New in v3.9: a mad phantom stays until the host is dead
+## New in v4.0: the sky fall fixed, phantoms that keep up, bloodstains you can always touch
+
+- **Sky fall fixed**: using a summon sign beside a bonfire while the Red Eye Orb was searching could send you into the sky, falling with no way out, or restart the area; a search now never begins while a phantom of yours is with you
+- **Phantoms keep up**: a phantom who falls behind or gets stuck is brought to you after a few seconds, unless he is fighting close by
+- **Phantoms and heights**: a phantom waits instead of jumping after you from a high place, and takes no fall damage; neither does the host you are summoned by or invade; a fall from a deadly height still kills them, as it kills you
+- **Phantoms give way**: a phantom standing on top of you steps back, so he no longer blocks a doorway
+- **Phantoms start sooner**: after you summon him a phantom follows once you are 4 m away, or after 8 seconds; before it was 7 m or 40 seconds
+- **Bloodstains**: Touch Bloodstain now shows every time you stand on a bloodstain, and again when you come back to it
+- **Summon signs**: signs lie on the ground; some hung in the air or sat too low on uneven ground
+
+## From v3.9: a mad phantom stays until the host is dead
 
 - **Mound-makers**: as a mad phantom your visit now lasts until the host is dead: kill his phantoms first if you like, the Vertebra Shackle comes with the host's death; before, killing his white phantoms ended the visit and sent you home
 - **Sleeping bosses**: summoned by the White Sign Soapstone, the Curse-rotted Greatwood, Darkeater Midir, the Twin Princes and the Soul of Cinder now start their fight when the host walks in; before, they waited until you walked up to them yourself
