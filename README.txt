@@ -407,7 +407,7 @@ CHANGELOG
   - Phantoms give way: a phantom standing on top of you steps back, so he no longer blocks a doorway
   - Phantoms start sooner: after you summon him a phantom follows once you are 4 m away, or after 8 seconds; before it was 7 m or 40 seconds
   - Bloodstains: Touch Bloodstain now shows every time you stand on a bloodstain, and again when you come back to it
-  - Summon signs: signs lie on the ground; some hung in the air or sat too low on uneven ground
+  - Summon signs: signs lie on the ground; some hung in the air or sat too low on uneven ground; the signs at bonfires inside boss rooms never showed, and now lie nearby, out in the area
   v3.9
   - Mound-makers: as a mad phantom your visit now lasts until the host is dead: kill his phantoms first if you like, the Vertebra Shackle comes with the host's death; before, killing his white phantoms ended the visit and sent you home
   - Sleeping bosses: summoned by the White Sign Soapstone, the Curse-rotted Greatwood, Darkeater Midir, the Twin Princes and the Soul of Cinder now start their fight when the host walks in; before, they waited until you walked up to them yourself

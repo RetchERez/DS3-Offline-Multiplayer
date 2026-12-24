@@ -16,7 +16,7 @@ Computer-controlled phantoms take the place of other players and follow the game
 - **Phantoms give way**: a phantom standing on top of you steps back, so he no longer blocks a doorway
 - **Phantoms start sooner**: after you summon him a phantom follows once you are 4 m away, or after 8 seconds; before it was 7 m or 40 seconds
 - **Bloodstains**: Touch Bloodstain now shows every time you stand on a bloodstain, and again when you come back to it
-- **Summon signs**: signs lie on the ground; some hung in the air or sat too low on uneven ground
+- **Summon signs**: signs lie on the ground; some hung in the air or sat too low on uneven ground; the signs at bonfires inside boss rooms never showed, and now lie nearby, out in the area
 
 ## From v3.9: a mad phantom stays until the host is dead
 
