@@ -175,3 +175,7 @@ Players report that the two run together. Put Seamless Co-op's `SeamlessCoop` fo
 - The Dark Souls modding community
 
 Works great with [DS3 Pause](https://github.com/RetchERez/DS3-Pause).
+
+---
+
+Unofficial fan project. Ownership, reuse and warranty: [legal notice](LEGAL.md)
