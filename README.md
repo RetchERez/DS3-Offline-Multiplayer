@@ -8,6 +8,10 @@ Computer-controlled phantoms take the place of other players and follow the game
 
 > **Never on the normal online game.** This mod changes game data files. Going online with modified files can get your account soft-banned. Play it offline, or with Seamless Co-op, and in no other way.
 
+<p align="center">
+<img src="title.png" alt="DS3 Offline Multiplayer" width="70%">
+</p>
+
 ## New in v4.0: the sky fall fixed, phantoms that keep up, bloodstains you can always touch
 
 - **Sky fall fixed**: using a summon sign beside a bonfire while the Red Eye Orb was searching could send you into the sky, falling with no way out, or restart the area; a search now never begins while a phantom of yours is with you
